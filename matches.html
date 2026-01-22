@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Matches | CricketPulse</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="matches.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="logo_img.jpg" alt="Logo" />
+        <span>Sports<span class="highlight">Matrix</span></span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="matches.html" class="active">Matches</a>
+        <a href="rules.html">Rules</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+    <div class="m-container">
+      <h1>Cricket Match Formats</h1>
+      <!-- Format Tabs -->
+      <div class="tabs">
+        <button class="tab-button" onclick="selectFormat('Test', event)">
+          Test
+        </button>
+        <button class="tab-button" onclick="selectFormat('T20', event)">
+          T20
+        </button>
+        <button class="tab-button" onclick="selectFormat('ODI', event)">
+          ODI
+        </button>
+        <button class="tab-button" onclick="selectFormat('Domestic', event)">
+          Domestic
+        </button>
+      </div>
+
+      <!-- Sub Tabs -->
+      <div class="sub-tabs" id="subTabs"></div>
+
+      <!-- Type Tabs -->
+      <div class="sub-tabs" id="typeTabs">
+        <button onclick="selectType('Upcoming', event)">Upcoming</button>
+        <button onclick="selectType('Result', event)">Result</button>
+      </div>
+
+      <div class="main-mc">
+        <div class="match-container" id="matchContainer"></div>
+      </div>
+    </div>
+
+    <script src="untitled-1.js"></script>
+  </body>
+</html>
